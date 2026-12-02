@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1020" viewBox="0 0 900 1020" role="img" aria-labelledby="title desc">
+  <title id="title">EMETS methodology flowchart</title>
+  <desc id="desc">A hand-drawn style top-to-bottom flowchart of the EMETS screening workflow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#303642" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="8"/>
+      <feColorMatrix values="0 0 0 0 0.97  0 0 0 0 0.95  0 0 0 0 0.89  0 0 0 .12 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1020" rx="18" fill="#fbf7eb"/>
+  <g fill="none" stroke="#303642" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- connectors -->
+    <path d="M447 114 C449 133 451 140 450 157" marker-end="url(#arrow)"/>
+    <path d="M449 247 C446 266 454 278 450 295" marker-end="url(#arrow)"/>
+    <path d="M449 402 C452 422 447 433 450 452" marker-end="url(#arrow)"/>
+    <path d="M450 515 C448 535 453 545 450 562" marker-end="url(#arrow)"/>
+    <path d="M451 625 C448 646 454 657 450 675" marker-end="url(#arrow)"/>
+    <path d="M450 738 C452 758 447 768 450 786" marker-end="url(#arrow)"/>
+    <path d="M450 850 C447 870 453 882 450 899" marker-end="url(#arrow)"/>
+    <!-- no branch -->
+    <path d="M342 349 C298 350 255 348 216 350" marker-end="url(#arrow)"/>
+    <!-- sketchy card outlines -->
+    <path d="M292 34 C323 29 573 31 605 36 C611 41 610 102 604 108 C566 114 333 112 295 108 C288 101 288 43 292 34Z" fill="#fffdf7"/>
+    <path d="M292 33 C344 31 558 32 607 37" opacity=".35"/>
+    <path d="M303 160 C345 155 551 157 596 162 C602 169 601 237 595 242 C553 248 346 246 304 241 C298 235 298 168 303 160Z" fill="#e5f0fa"/>
+    <path d="M304 159 C376 158 529 158 597 163" opacity=".35"/>
+    <path d="M326 298 C355 293 544 295 573 300 C580 306 579 394 573 399 C536 404 364 402 328 397 C322 391 321 307 326 298Z" fill="#fff0bf"/>
+    <path d="M326 298 C395 296 509 296 574 301" opacity=".35"/>
+    <path d="M29 311 C70 306 188 308 215 313 C221 320 220 382 214 388 C184 393 72 391 31 386 C25 379 25 321 29 311Z" fill="#f8e2dc"/>
+    <path d="M30 311 C87 309 159 309 216 314" opacity=".35"/>
+    <path d="M306 455 C346 450 554 452 594 457 C600 464 599 506 593 511 C552 516 348 514 308 509 C302 503 302 463 306 455Z" fill="#e8f2df"/>
+    <path d="M306 455 C372 453 528 453 595 458" opacity=".35"/>
+    <path d="M306 565 C346 560 554 562 594 567 C600 574 599 616 593 621 C552 626 348 624 308 619 C302 613 302 573 306 565Z" fill="#e5f0fa"/>
+    <path d="M306 565 C373 563 528 563 595 568" opacity=".35"/>
+    <path d="M306 678 C346 673 554 675 594 680 C600 687 599 729 593 734 C552 739 348 737 308 732 C302 726 302 686 306 678Z" fill="#f1e8f8"/>
+    <path d="M306 678 C374 676 527 676 595 681" opacity=".35"/>
+    <path d="M306 789 C346 784 554 786 594 791 C600 798 599 840 593 845 C552 850 348 848 308 843 C302 837 302 797 306 789Z" fill="#fff0bf"/>
+    <path d="M306 789 C375 787 529 787 595 792" opacity=".35"/>
+    <path d="M306 902 C346 897 554 899 594 904 C600 911 599 953 593 958 C552 963 348 961 308 956 C302 950 302 910 306 902Z" fill="#e8f2df"/>
+    <path d="M306 902 C377 900 528 900 595 905" opacity=".35"/>
+  </g>
+  <g fill="#303642" text-anchor="middle" font-family="'Segoe Print','Comic Sans MS',cursive">
+    <text x="450" y="68" font-size="22" font-weight="600">Upload fundus image</text>
+    <text x="450" y="194" font-size="21" font-weight="600">Image clear enough?</text>
+    <text x="450" y="326" font-size="20" font-weight="600">Preprocess image</text>
+    <text x="450" y="355" font-size="14">resize · denoise · normalize</text>
+    <text x="122" y="344" font-size="16" font-weight="600">No</text>
+    <text x="122" y="369" font-size="16">Try a clearer photo</text>
+    <text x="450" y="484" font-size="20" font-weight="600">EfficientNet-B0</text>
+    <text x="450" y="596" font-size="20" font-weight="600">Estimate confidence</text>
+    <text x="450" y="710" font-size="20" font-weight="600">Grad-CAM + region estimate</text>
+    <text x="450" y="821" font-size="20" font-weight="600">Prepare screening results</text>
+    <text x="450" y="934" font-size="20" font-weight="600">Clinician reviews findings</text>
+    <text x="450" y="994" font-size="15" font-style="italic">Screening support only · not a diagnosis</text>
+  </g>
+  <g fill="#303642" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" font-weight="600">
+    <text x="475" y="277">Yes</text>
+  </g>
+</svg>

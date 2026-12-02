@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: emets_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DISABLE_SQLALCHEMY_CEXT=1
+    volumes:
+      - ./backend/uploads:/app/backend/uploads
+      - ./backend/results:/app/backend/results
+      - ./backend/emets.db:/app/backend/emets.db
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: emets_frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
